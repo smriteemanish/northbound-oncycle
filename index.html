@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Home · OnCycle</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=Caveat:wght@600;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="bar" id="bar"></header>
+    <main>
+      <section class="hero">
+        <div class="herotext">
+          <h1 data-i="h_claim"></h1>
+          <p class="sub" data-i="h_sub"></p>
+          <a class="btn" href="checkin.html" data-i="cta"></a>
+        </div>
+        <figure class="cal" aria-label="Calendar">
+          <figcaption class="hand" data-i="cal_t"></figcaption>
+          <div class="grid" id="cal"></div>
+          <div class="legend">
+            <span class="lg e" data-i="cal_e"></span><span class="lg a" data-i="cal_a"></span>
+          </div>
+          <div class="stamp" id="stamp" data-i="cal_n"></div>
+        </figure>
+      </section>
+      <section class="stats" id="stats">
+        <div><b data-n="54.5" data-s="%">0</b><span data-i="st1"></span></div>
+        <div><b data-n="2.6" data-s="×">0</b><span data-i="st2"></span></div>
+        <div><b data-n="10358" data-s="">0</b><span data-i="st3"></span></div>
+      </section>
+      <section class="tapes">
+        <div class="tapeshead">
+          <h2 data-i="rec_h"></h2>
+          <p class="hand" data-i="rec_hand"></p>
+        </div>
+        <div class="scroller"><ol class="track" id="track"></ol></div>
+        <div class="device" id="device">
+          <div class="left">
+            <div class="bay">
+              <div class="bigc" id="bigc">
+                <div class="lbl" id="bLbl"></div>
+                <div class="win"><i class="reel"></i><i class="strand"></i><i class="reel"></i></div>
+              </div>
+            </div>
+            <div class="lcd">
+              <span><small data-i="tape"></small> <b id="lcdN"></b></span><span id="lcdY"></span
+              ><small data-i="side"></small>
+            </div>
+            <div class="keys">
+              <button id="kF" data-i="kRew"></button><button id="kB" data-i="kBack"></button
+              ><button id="kN" data-i="kNext"></button><button id="kL" data-i="kLast"></button>
+            </div>
+          </div>
+          <article class="notes" aria-live="polite">
+            <h3 id="dT"></h3>
+            <p id="dB"></p>
+            <ul class="facts" id="dF"></ul>
+            <aside class="slip">
+              <b data-i="cant"></b>
+              <p id="dC"></p>
+            </aside>
+            <p class="srcl"><span data-i="src"></span>: <span id="dS"></span></p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer id="foot"></footer>
+    <script src="config.js"></script>
+    <script src="text.js"></script>
+    <script src="tapes.js"></script>
+    <script src="common.js"></script>
+    <script src="home.js"></script>
+  </body>
+</html>
