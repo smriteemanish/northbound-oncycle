@@ -13,7 +13,7 @@ const TAPES = [
     fr: {
       l: "bases militaires",
       t: "Testés sur de jeunes hommes, pour la guerre",
-      b: "Les données de sécurité viennent d’études du milieu du siècle sur des animaux et de jeunes hommes en bonne santé, surtout en contexte militaire. Des limites ont été fixées à l’époque, sans que personne ne prenne en considération les périodes, les hormones ou la grossesse.",
+      b: "Les données de sécurité viennent d’études du milieu du siècle sur des animaux et de jeunes hommes en bonne santé, surtout en contexte militaire. Des limites ont été fixées à l’époque, sans que personne ne prenne en considération les règles, les hormones ou la grossesse.",
       f: ["Seuils fixés par des études militaires des années 1960", "Aucun suivi reproductif"],
       c: "L’absence de test ne prouve pas un danger. Elle montre que la question n’a pas été posée.",
     },
