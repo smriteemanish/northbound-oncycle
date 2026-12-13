@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Evidence · OnCycle</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=Caveat:wght@600;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="evidence">
+    <header class="bar" id="bar"></header>
+    <main>
+      <section class="page wide">
+        <h1 class="ph" data-i="e_h"></h1>
+        <p class="lead" data-i="e_lead"></p>
+        <div class="counter">
+          <div><b id="cnt">0</b><span data-i="e_count"></span></div>
+          <button class="btn alt" id="csv" data-i="e_csv"></button>
+        </div>
+        <p class="small" id="status" role="status"></p>
+        <h2 data-i="e_sx"></h2>
+        <div class="key">
+          <span class="k p" data-i="e_pub"></span><span class="k l" data-i="e_live"></span>
+        </div>
+        <div id="sxBars"></div>
+        <h2 data-i="e_dose"></h2>
+        <div class="key">
+          <span class="k p" data-i="e_pub"></span><span class="k l" data-i="e_live"></span>
+        </div>
+        <div id="doseBars"></div>
+        <p class="small" data-i="e_note"></p>
+        <h2 data-i="e_pat"></h2>
+        <p class="small" data-i="e_pat_n"></p>
+        <div id="pattern"></div>
+        <h2 data-i="c_h"></h2>
+        <ul class="srcs">
+          <li data-i="c_1"></li>
+          <li data-i="c_2"></li>
+          <li data-i="c_3"></li>
+        </ul>
+      </section>
+    </main>
+    <footer id="foot"></footer>
+    <script src="config.js"></script>
+    <script src="text.js"></script>
+    <script src="common.js"></script>
+    <script src="evidence.js"></script>
+  </body>
+</html>
