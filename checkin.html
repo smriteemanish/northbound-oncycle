@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Check in · OnCycle</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=Caveat:wght@600;700&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="checkin">
+    <header class="bar" id="bar"></header>
+    <main>
+      <section class="page">
+        <h1 class="ph" data-i="ci_h"></h1>
+        <p class="lead" data-i="ci_lead"></p>
+        <form id="f" autocomplete="off">
+          <fieldset>
+            <legend data-i="f_exp"></legend>
+            <label class="fld"
+              ><span data-i="f_days"></span><input id="days" type="number" min="0" max="365" value="2"
+            /></label>
+            <div class="radios">
+              <label><input type="radio" name="ex" value="0" checked /><span data-i="ex0"></span></label
+              ><label><input type="radio" name="ex" value="1" /><span data-i="ex1"></span></label
+              ><label><input type="radio" name="ex" value="2" /><span data-i="ex2"></span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend data-i="f_preg"></legend>
+            <select id="preg" aria-label="Pregnancy">
+              <option value="p0" data-i="p0"></option>
+              <option value="p1" data-i="p1"></option>
+              <option value="p2" data-i="p2"></option>
+              <option value="p3" data-i="p3"></option>
+            </select>
+          </fieldset>
+          <fieldset class="urg">
+            <legend data-i="f_urg"></legend>
+            <label><input type="checkbox" name="u" value="soak" /><span data-i="u_soak"></span></label>
+            <label><input type="checkbox" name="u" value="dizzy" /><span data-i="u_dizzy"></span></label>
+            <label><input type="checkbox" name="u" value="preg" /><span data-i="u_preg"></span></label>
+            <label><input type="checkbox" name="u" value="clot" /><span data-i="u_clot"></span></label>
+          </fieldset>
+          <fieldset>
+            <legend data-i="f_sx"></legend>
+            <label><input type="checkbox" name="s" value="early" /><span data-i="sx_early"></span></label>
+            <label><input type="checkbox" name="s" value="cramp" /><span data-i="sx_cramp"></span></label>
+            <label><input type="checkbox" name="s" value="late" /><span data-i="sx_late"></span></label>
+            <label><input type="checkbox" name="s" value="heavy" /><span data-i="sx_heavy"></span></label>
+            <label><input type="checkbox" name="s" value="spot" /><span data-i="sx_spot"></span></label>
+            <label><input type="checkbox" name="s" value="breast" /><span data-i="sx_breast"></span></label>
+          </fieldset>
+          <fieldset>
+            <legend data-i="f_base"></legend>
+            <label class="fld"
+              ><span data-i="f_cyc"></span><input id="cyc" type="number" min="15" max="90" placeholder="28"
+            /></label>
+            <label class="fld"
+              ><span data-i="f_when"></span><input id="when" type="number" min="1" max="90" placeholder="19"
+            /></label>
+            <label class="fld"
+              ><span data-i="f_chg"></span><textarea id="chg" data-ph="f_ph"></textarea>
+            </label>
+          </fieldset>
+          <button class="btn" type="submit" data-i="f_go"></button>
+        </form>
+        <div id="res" role="status"></div>
+      </section>
+    </main>
+    <footer id="foot"></footer>
+    <script src="config.js"></script>
+    <script src="text.js"></script>
+    <script src="common.js"></script>
+    <script src="checkin.js"></script>
+  </body>
+</html>
